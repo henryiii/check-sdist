@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = ["pathlib", "pathspec"]
+__lazy_modules__ = {"pathlib", "pathspec"}
 
 from pathlib import Path
 from typing import Any, ClassVar, Protocol, runtime_checkable

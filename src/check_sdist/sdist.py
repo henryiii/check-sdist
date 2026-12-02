@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = ["shutil", "subprocess", "sys", "tarfile", "tempfile"]
+__lazy_modules__ = {"shutil", "subprocess", "tarfile", "tempfile", "typing"}
 
 import shutil
 import subprocess

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = [f"{__spec__.parent}._base", "pathlib", "typing"]
+__lazy_modules__ = {"typing", f"{__spec__.parent}._base"}
 
 from typing import Any, ClassVar
 
