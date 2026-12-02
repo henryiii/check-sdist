@@ -1,11 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = [
-    f"{__spec__.parent}._base",
-    "functools",
-    "importlib.metadata",
-    "typing",
-]
+__lazy_modules__ = {"importlib.metadata", "typing", f"{__spec__.parent}._base"}
 
 import functools
 import importlib.metadata

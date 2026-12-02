@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-__lazy_modules__ = ["subprocess"]
+__lazy_modules__ = {"subprocess"}
 
 import subprocess
 from pathlib import Path

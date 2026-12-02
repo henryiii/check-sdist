@@ -1,7 +1,8 @@
 from __future__ import annotations
 
-__lazy_modules__ = [
+__lazy_modules__ = {
     "argparse",
+    "check_sdist",
     "check_sdist._compat",
     "check_sdist.backends",
     "check_sdist.git",
@@ -12,7 +13,7 @@ __lazy_modules__ = [
     "pathlib",
     "pathspec",
     "typing",
-]
+}
 
 import argparse
 import contextlib
